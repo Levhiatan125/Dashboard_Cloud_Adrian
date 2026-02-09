@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agregar Nuevo Producto</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Alta de nuevos productos</h1>
+
+        <div class="product-form">
+            <div class="form-group">
+                <label for="titulo">Nombre del producto</label>
+                <input type="text" id="titulo" placeholder="Nombre del producto...">
+            </div>
+
+            <div class="form-group">
+                <label for="precio">Precio</label>
+                <input type="number" id="precio" step="0.01" placeholder="$0.00">
+            </div>
+
+            <div class="form-group">
+                <label for="categoria">Categoría</label>
+                <select id="categoria">
+                    <option value="Smartphone">Smartphone</option>
+                    <option value="Laptop">Laptop</option>
+                    <option value="Fragrances">Fragrances</option>
+                    <option value="Skincare">Skincare</option>
+                    <option value="Groceries">Groceries</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="descripcion">Descripción</label>
+                <textarea id="descripcion" placeholder="Descripción del producto..."></textarea>
+            </div>
+
+            <div class="button-container">
+                <button type="button" class="btn-back" onclick="window.location.href='../'">
+                    Come Back
+                </button>
+                
+                <button type="button" class="btn-submit" id="agregar">
+                    Agregar Producto
+                </button>
+            </div>
+        </div>
+
+        <div id="mensaje-exito" style="display: none; margin-top: 20px; padding: 15px; border: 1px solid #ccc;"></div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>

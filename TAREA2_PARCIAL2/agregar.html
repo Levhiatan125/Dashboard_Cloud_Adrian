@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Nuevo Producto DummyJSON</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">Dummy<span>JSON</span></h1>
+            <a href="index.html" style="text-decoration: none; color: var(--text-secondary); font-size: 0.8rem;">← VOLVER AL PANEL</a>
+        </nav>
+    </header>
+
+    <main class="admin-container" style="display: block;">
+        <div class="form-card">
+            <h2>Nuevo Producto</h2>
+            <p style="color: var(--text-secondary); font-size: 0.9rem;">Completa los campos para añadir al inventario.</p>
+            <hr style="border: 0; border-top: 1px solid var(--border); margin: 20px 0;">
+            
+            <form id="formAdd">
+                <div class="form-group">
+                    <label for="title">Nombre del Producto</label>
+                    <input type="text" id="title" required placeholder="Ej. Reloj de Lujo">
+                </div>
+
+                <div class="form-group">
+                    <label for="price">Precio de Venta</label>
+                    <input type="number" id="price" step="0.01" required placeholder="0.00">
+                </div>
+
+                <div class="form-group">
+                    <label for="category">Categoría</label>
+                    <input type="text" id="category" required placeholder="Ej. fragrances">
+                </div>
+
+                <div style="margin-top: 30px;">
+                    <button type="submit" class="btn-add">CREAR PRODUCTO</button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <script src="agregar.js"></script>
+</body>
+</html>

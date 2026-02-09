@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>DummyJSON Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">Dummy<span>JSON</span></h1>
+            <div class="buscador">
+                <input type="text" id="busqueda" placeholder="Buscar y presionar Enter...">
+            </div>
+            <a href="agregar.html" class="btn-add" style="text-decoration:none;">+ NUEVO PRODUCTO</a>
+        </nav>
+    </header>
+
+    <main class="admin-container">
+        <aside class="sidebar">
+            <h3>Controles</h3>
+            <label>Filtrar por Categoría</label>
+            <select id="categoriaSelect">
+                <option value="">Todas las categorías</option>
+            </select>
+
+            <label>Ordenar por</label>
+            <select id="ordenarSelect">
+                <option value="title-asc">Título (A-Z)</option>
+                <option value="title-desc">Título (Z-A)</option>
+                <option value="price-asc">Precio (Menor a Mayor)</option>
+                <option value="price-desc">Precio (Mayor a Menor)</option>
+            </select>
+        </aside>
+
+        <section class="content">
+            <table class="tabla-admin">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Foto</th>
+                        <th>Título</th>
+                        <th>Precio</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="cuerpoTabla">
+                    </tbody>
+            </table>
+
+            <div class="paginacion">
+                <button id="prevBtn">Anterior</button>
+                <span id="pageInfo">Página 1</span>
+                <button id="nextBtn">Siguiente</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>
